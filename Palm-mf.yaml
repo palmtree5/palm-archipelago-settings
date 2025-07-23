@@ -1,0 +1,31 @@
+description: "Palm Metroid Fusion settings"
+game: Metroid Fusion
+name: Palm-mf
+Metroid Fusion:
+  progression_balancing: normal
+  accessibility: full
+  EarlyProgression: advanced
+  TrickyShinesparksInRegionLogic: false
+  GameMode: open_sector_hub
+  InfantMetroidsInPool: 10
+  InfantMetroidsRequired: 8
+  PaletteRandomization: true
+  EnableHints: true
+  RevealHiddenBlocks: true
+  FastDoorTransitions: true
+  MissileDataAmmo: 10
+  MissileTankAmmo: 5
+  PowerBombDataAmmo: 10
+  PowerBombTankAmmo: 2
+  local_items: [
+    "Infant Metroid",
+    "Infant Metroid",
+    "Infant Metroid",
+    "Infant Metroid",
+    "Infant Metroid",
+    "Infant Metroid",
+    "Infant Metroid",
+    "Infant Metroid",
+    "Infant Metroid",
+    "Infant Metroid"
+  ]

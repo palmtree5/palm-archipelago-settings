@@ -1,0 +1,63 @@
+description: 'Palm MM Recomp settings'
+game: Majora's Mask Recompiled
+name: Palm-mm
+Majora's Mask Recompiled:
+  progression_balancing: normal
+  accessibility: full
+  logic_difficulty: normal
+  majora_remains_required: 4
+  moon_remains_required: 3
+  camc: true
+  swordless: false
+  shieldless: false
+  start_with_soaring: true
+  starting_hearts: 12
+  starting_hearts_are_containers_or_pieces: containers
+  shuffle_regional_maps: starting
+  shuffle_boss_remains: vanilla
+  remains_allow_boss_warps: true
+  shuffle_spiderhouse_reward: true
+  skullsanity: vanilla
+  shopsanity: advanced
+  scrubsanity: true
+  shop_prices: offensive
+  cowsanity: true
+  shuffle_great_fairy_rewards: true
+  keysanity: true
+  fairysanity: true
+  start_with_consumables: true
+  permanent_chateau_romani: true
+  start_with_inverted_time: true
+  receive_filled_wallets: true
+  magic_is_a_trap: false
+  damage_multiplier: normal
+  death_behavior: vanilla
+  exclude_locations: [
+    "North Clock Town Deku Playground All Days",
+    "East Clock Town Honey and Darling All Days",
+    "East Clock Town Shooting Gallery Perfect 50 Points",
+    "East Clock Town Treasure Game Chest (Deku)",
+    "East Clock Town Treasure Game Chest (Human)",
+    "East Clock Town Treasure Game Chest (Zora)",
+    "Stock Pot Inn Anju and Kafei",
+    "West Clock Town Lottery Any Day",
+    "Swamp Shooting Gallery 2120 Points",
+    "Swamp Shooting Gallery 2180 Points",
+    "Beaver Bros. Race HP",
+    "Don Gero Mask Frog Song HP",
+    "Great Bay Marine Research Lab Zora Egg Delivery Song"
+  ]
+  start_hints: [
+    "Oath to Order"
+  ]
+  start_location_hints: [
+    "Romani Ranch Defended Against Aliens",
+    "Romani Ranch Helping Cremia",
+    "Deku Palace Butler Race",
+    "Swamp Spider House Reward",
+    "Goron Racetrack Prize",
+    "Tour Witch Target Shooting",
+    "Ocean Spider House Reward",
+    "Great Bay (Cleared) Fisherman Island Game HP",
+    "Beaver Bros. Race Bottle Reward"
+  ]

@@ -1,0 +1,171 @@
+Ocarina of Time:
+  progression_balancing: 50
+  accessibility: locations
+  exclude_locations: [
+    "Deku Theater Mask of Truth",
+    "GF HBA 1500 Points"
+  ]
+  logic_rules: glitchless
+  logic_no_night_tokens_without_suns_song: 'false'
+  open_forest: closed_deku
+  open_kakariko: open
+  open_door_of_time: 'true'
+  zora_fountain: closed
+  gerudo_fortress: fast
+  bridge: dungeons
+  trials: 0
+  starting_age:
+    child: 50
+    adult: 50
+  shuffle_interior_entrances: all
+  shuffle_grotto_entrances: 'true'
+  shuffle_dungeon_entrances: simple
+  shuffle_overworld_entrances: 'false'
+  owl_drops: 'true'
+  warp_songs: 'true'
+  spawn_positions: both
+  shuffle_bosses: off
+  triforce_hunt: 'false'
+  triforce_goal: 20
+  extra_triforce_percentage: 50
+  bombchus_in_logic: 'false'
+  dungeon_shortcuts: off
+  dungeon_shortcuts_list: []
+  mq_dungeons_mode: vanilla
+  mq_dungeons_list: []
+  mq_dungeons_count: 0
+  bridge_stones: 3
+  bridge_medallions: 2
+  bridge_rewards: 2
+  bridge_tokens: 40
+  bridge_hearts: 20
+  shuffle_mapcompass: startwith
+  shuffle_smallkeys: keysanity
+  shuffle_hideoutkeys: vanilla
+  shuffle_bosskeys: keysanity
+  enhance_map_compass: 'false'
+  shuffle_ganon_bosskey: dungeons
+  ganon_bosskey_medallions: 6
+  ganon_bosskey_stones: 3
+  ganon_bosskey_rewards: 6
+  ganon_bosskey_tokens: 40
+  ganon_bosskey_hearts: 20
+  key_rings: all
+  key_rings_list: []
+  shuffle_song_items: song
+  shopsanity: fixed_number
+  shop_slots: 4
+  shopsanity_prices: normal
+  tokensanity: off
+  shuffle_scrubs: low
+  shuffle_child_trade: skip_child_zelda
+  shuffle_freestanding_items: off
+  shuffle_pots: all
+  shuffle_crates: off
+  shuffle_cows: 'false'
+  shuffle_beehives: 'false'
+  shuffle_kokiri_sword: 'true'
+  shuffle_ocarinas: 'false'
+  shuffle_gerudo_card: 'false'
+  shuffle_beans: 'false'
+  shuffle_medigoron_carpet_salesman: 'false'
+  shuffle_frog_song_rupees: 'false'
+  no_escape_sequence: 'true'
+  no_guard_stealth: 'true'
+  no_epona_race: 'true'
+  skip_some_minigame_phases: 'true'
+  complete_mask_quest: 'false'
+  useful_cutscenes: 'false'
+  fast_chests: 'true'
+  free_scarecrow: 'true'
+  fast_bunny_hood: 'false'
+  plant_beans: 'false'
+  chicken_count: 3
+  big_poe_count: 1
+  fae_torch_count: 24
+  correct_chest_appearances: both
+  minor_items_as_major_chest: 'false'
+  invisible_chests: 'false'
+  correct_potcrate_appearances: textures_unchecked
+  hints: always
+  misc_hints: 'true'
+  hint_dist: async
+  text_shuffle: none
+  damage_multiplier: normal
+  deadly_bonks: none
+  no_collectible_hearts: 'false'
+  starting_tod: default
+  blue_fire_arrows: 'true'
+  fix_broken_drops: 'false'
+  start_with_consumables: 'true'
+  start_with_rupees: 'false'
+  item_pool_value: balanced
+  junk_ice_traps: off
+  ice_trap_appearance: major_only
+  adult_trade_start: claim_check
+  default_targeting: hold
+  display_dpad: 'true'
+  dpad_dungeon_menu: 'true'
+  correct_model_colors: 'true'
+  background_music: normal
+  fanfares: normal
+  ocarina_fanfares: 'false'
+  kokiri_color: random
+  goron_color: random
+  zora_color: random
+  silver_gauntlets_color: random
+  golden_gauntlets_color: random
+  mirror_shield_frame_color: random
+  navi_color_default_inner: random
+  navi_color_default_outer: random
+  navi_color_enemy_inner: random
+  navi_color_enemy_outer: random
+  navi_color_npc_inner: random
+  navi_color_npc_outer: random
+  navi_color_prop_inner: random
+  navi_color_prop_outer: random
+  sword_trail_duration: random
+  sword_trail_color_inner: random
+  sword_trail_color_outer: random
+  bombchu_trail_color_inner: random
+  bombchu_trail_color_outer: random
+  boomerang_trail_color_inner: random
+  boomerang_trail_color_outer: random
+  heart_color: random
+  magic_color: random
+  a_button_color: random
+  b_button_color: random
+  c_button_color: random
+  start_button_color: random
+  sfx_navi_overworld: random
+  sfx_navi_enemy: random
+  sfx_low_hp: default
+  sfx_menu_cursor: default
+  sfx_menu_select: default
+  sfx_nightfall: default
+  sfx_horse_neigh: default
+  sfx_hover_boots: default
+  sfx_ocarina: ocarina
+  logic_tricks: [
+    "Fewer Tunic Requirements", 
+    "Hidden Grottos without Stone of Agony", 
+    "Pass Through Visible One-Way Collisions", 
+    "Hammer Rusted Switches Through Walls", 
+    "Man On Roof without Hookshot", 
+    "Windmill PoH as Adult with Nothing", 
+    "Crater's Bean PoH with Hover Boots",
+    "Child Dead Hand without Kokiri Sword",
+    "Dodongo's Cavern Spike Trap Room Jump without Hover Boots",
+    "Forest Temple East Courtyard Vines with Hookshot", 
+    "Bottom of the Well without Lens of Truth",
+    "Ganon's Castle without Lens of Truth",
+    "Gerudo Training Ground without Lens of Truth", 
+    "Shadow Temple Stationary Objects without Lens of Truth",
+    "Shadow Temple Invisible Moving Platform without Lens of Truth",
+    "Shadow Temple Bongo Bongo without Lens of Truth",
+    "Spirit Temple without Lens of Truth"
+  ]
+  death_link: 'false'
+description: 'Generated by https://archipelago.gg.'
+game: Ocarina of Time
+name: Palm-oot

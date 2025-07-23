@@ -1,0 +1,27 @@
+description: 'Palm Zero Mission settings'
+game: Metroid Zero Mission
+name: Palm-zeromission
+Metroid Zero Mission:
+  progression_balancing: normal
+  accessibility: full
+  game_difficulty: normal
+  remote_items: true
+  goal: bosses
+  chozodia_access: open
+  skip_chozodia_stealth: true
+  unknown_items_always_usable: true
+  layout_patches: true
+  morph_ball: early
+  start_with_maps: true
+  logic_difficulty: normal
+  combat_logic_difficulty: normal
+  ibj_in_logic: vertical_only
+  hazard_runs: true
+  walljumps_in_logic: false
+  tricky_shinesparks: false
+  buff_pb_drops: true
+  plasma_beam_hint: true
+  elevator_speed: fast
+  skip_tourian_opening_cutscenes: true
+  fast_item_banners: true
+  display_nonlocal_items: match_series
