@@ -24,7 +24,7 @@ Ocarina of Time:
   owl_drops: 'true'
   warp_songs: 'true'
   spawn_positions: both
-  shuffle_bosses: off
+  shuffle_bosses: limited
   triforce_hunt: 'false'
   triforce_goal: 20
   extra_triforce_percentage: 50
@@ -61,8 +61,8 @@ Ocarina of Time:
   shuffle_child_trade: skip_child_zelda
   shuffle_freestanding_items: off
   shuffle_pots: all
-  shuffle_crates: off
-  shuffle_cows: 'false'
+  shuffle_crates: all
+  shuffle_cows: 'true'
   shuffle_beehives: 'false'
   shuffle_kokiri_sword: 'true'
   shuffle_ocarinas: 'false'

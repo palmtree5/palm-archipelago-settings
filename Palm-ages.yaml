@@ -11,7 +11,7 @@ The Legend of Zelda - Oracle of Ages:
   animal_companion: dimitri
   default_seed: ember
   shuffle_dungeons: shuffle
-  master_keys: all_small_keys
+  master_keys: disabled
   keysanity_small_keys: true
   keysanity_boss_keys: true
   keysanity_maps_compasses: false
