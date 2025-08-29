@@ -1,0 +1,26 @@
+﻿name: Palm-fe8
+description: Palm FE8 settings
+game: Fire Emblem Sacred Stones
+requires:
+  version: 0.6.3
+Fire Emblem Sacred Stones:
+  progression_balancing: normal
+  accessibility: full
+  player_unit_rando: false
+  player_unit_monsters: false
+  super_demon_king: false
+  smooth_level_caps: true
+  min_endgame_level_cap: 40
+  required_holy_weapons: 4
+  exclude_latona: true
+  easier_5x: true
+  unbreakable_regalia: true
+  tower_enabled: true
+  ruins_enabled: false
+  shuffle_skirmish_tables: true
+  lockpick_usability: vanilla
+  normalize_genders: false
+  death_link: off
+  growth_rando: vanilla
+  music_rando: vanilla
+  goal: defeatformortiis
